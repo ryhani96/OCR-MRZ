@@ -127,7 +127,7 @@ def mrz_date_to_iso(mrz_date):
 # --- Example Usage ---
 if __name__ == "__main__":
     # Replace with the path to your passport/ID image
-    image_file = "WhatsApp Image 2026-05-12 at 16.56.10.jpeg"
+    image_file = "sample_passport.jpg"
 
     
     print("Extracting text...")
